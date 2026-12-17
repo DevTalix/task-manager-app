@@ -15,10 +15,22 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Taskly — Real-Time Task Manager",
-  description:
-    "Organise tasks, track progress, and manage daily activities efficiently.",
+  description: "Organise tasks, track progress, and manage daily activities efficiently.",
+  manifest: "/manifest.json",
+  icons: {
+    icon: "/icon-192.png",
+    apple: "/apple-touch-icon.png",
+  },
+  appleWebApp: {
+    capable: true,
+    title: "Taskly",
+    statusBarStyle: "default",
+  },
 };
 
+export const viewport = {
+  themeColor: "#4f46e5",
+};
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
